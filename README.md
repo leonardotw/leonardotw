@@ -9,4 +9,4 @@
 - 🛡️ **CIRCL Vulnerability-Lookup:** [cvepremium.circl.lu/user/gehirn](https://cvepremium.circl.lu/user/gehirn)
 
 #### Foco Técnico
-`Threat Intelligence` · `DevSecOps` · `Kubernetes / AWS / GCP` · `SAST / DAST` · `AI / LLM Security (OWASP & NIST)` · `FIDO2 / PicoKey` · `Digital Forensics`
+`Threat Intelligence` · `DevSecOps` · `Kubernetes / AWS / GCP / Azure / Oracle` · `SAST / DAST` · `AI / LLM Security (OWASP & NIST)` · `FIDO2 / PicoKey` · `Digital Forensics`
